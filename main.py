@@ -1,4 +1,4 @@
-import os,re
+import re,os
 e=os.getenv
 i,o=e('MAKEFUN_INPUT_DIR','/input'),e('MAKEFUN_OUTPUT_DIR','/output')
 f,=os.listdir(i)
